@@ -1,11 +1,11 @@
 # Portfolio State
 
 ## Account Summary
-- **Last Updated:** (will be filled on first run)
-- **Cash Balance:** TBD
-- **Portfolio Value:** TBD
-- **Daily P&L:** TBD
-- **Daily P&L %:** TBD
+- **Last Updated:** 2026-08-17 09:45 ET (Market Open Execution)
+- **Cash Balance:** $99,871.35
+- **Portfolio Value:** $99,871.35
+- **Daily P&L:** $0.00
+- **Daily P&L %:** 0.00%
 
 ## Open Positions
 | Symbol | Qty | Avg Entry | Current Price | Stop Price | Unrealized P&L | Days Held |
@@ -15,7 +15,9 @@
 ## Daily Trade Summary
 - **Trades Today:** 0
 - **Realized P&L Today:** $0.00
-- **Daily Loss Limit Remaining:** TBD (3% of portfolio)
+- **Daily Loss Limit Remaining:** $2,996.14 (3% of portfolio)
 
 ## Notes
-Agent initialized. Running in paper trading mode until memory/go_live.md is set.
+- Agent running in paper trading mode (no memory/go_live.md).
+- Alpaca account ACTIVE, buying_power $399,485.40, non-marginable $99,871.35.
+- 2026-08-17 09:45 ET: Market Open Execution ran; watchlist empty (no HIGH conviction tickers). No orders placed.
